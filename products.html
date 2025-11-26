@@ -1,0 +1,1724 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rephadex</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <!-- <i class="bi bi-capsule"></i> Rephadex -->
+           <img src="Image/logo/Rephadex.jpg" alt="" height="90px" width="90px">
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="partners.html">Partners</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="career.html">Career</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div
+      class="page-header"
+      style="background: linear-gradient(135deg, #003d7a 0%, #0066cc 100%)"
+    >
+      <div
+        style="
+          position: absolute;
+          top: 0;
+          right: 0;
+          width: 40%;
+          height: 100%;
+          background-image: url('https://via.placeholder.com/600x800/0066cc/ffffff?text=Products');
+          background-size: cover;
+          background-position: center;
+          opacity: 0.2;
+          z-index: 1;
+        "
+      ></div>
+      <div class="container">
+        <div class="page-header-content">
+          <nav aria-label="breadcrumb" class="breadcrumb-custom">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+              <li class="breadcrumb-item active">Products</li>
+            </ol>
+          </nav>
+          <h1 class="display-4 fw-bold mb-3">Our Products</h1>
+          <p class="lead">
+            Comprehensive range of pharmaceuticals and nutraceuticals
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Tabs -->
+    <section class="section">
+      <div class="container">
+        <div class="category-tabs">
+          <button
+            class="category-tab active"
+            onclick="showCategory('nutraceuticals')"
+          >
+            Nutraceuticals
+          </button>
+          <button
+            class="category-tab"
+            onclick="showCategory('pharmaceuticals')"
+          >
+            Pharmaceuticals
+          </button>
+        </div>
+
+        <!-- Nutraceuticals Category -->
+        <div id="nutraceuticals" class="category-content">
+          <h2 class="mb-5 text-center">Nutraceutical Products</h2>
+
+          <!-- General Wellness & Immunity -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-heart-pulse text-primary"></i> General Wellness &
+              Immunity
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=daily-multivitamins"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Rebavit Cap"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      General Wellness & Immunity
+                    </div>
+                    <h5 class="product-name heading-big">Daily Multivitamins</h5>
+                    <p class="product-benefits">
+                      Supports general wellness and boosts immunity with
+                      essential vitamins and nutrients.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=antioxidants"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Rebavit Syp"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      General Wellness & Immunity
+                    </div>
+                    <h5 class="product-name">Antioxidants</h5>
+                    <p class="product-benefits">
+                      Liquid formulation for enhanced immunity and overall
+                      wellness support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=immunity-booster"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Rebavit Syp"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      General Wellness & Immunity
+                    </div>
+                    <h5 class="product-name">Immunity Boosters</h5>
+                    <p class="product-benefits">
+                      Liquid formulation for enhanced immunity and overall
+                      wellness support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=herbal-wellness"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Rebavit Syp"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      General Wellness & Immunity
+                    </div>
+                    <h5 class="product-name">Herbal Wellness</h5>
+                    <p class="product-benefits">
+                      Liquid formulation for enhanced immunity and overall
+                      wellness support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bone & Joint Health -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-bone text-primary"></i> Bone & Joint Health
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=calcium&vitamin"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop"
+                    alt="Calciblis"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Bone & Joint Health</div>
+                    <h5 class="product-name">Calcium & Vitamin D</h5>
+                    <p class="product-benefits">
+                      Promotes bone strength and joint health with essential
+                      calcium and minerals.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=Glucosamine"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=400&fit=crop"
+                    alt="Ostoreph"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Bone & Joint Health</div>
+                    <h5 class="product-name">Glucosamine</h5>
+                    <p class="product-benefits">
+                      Advanced formula for bone density and joint mobility
+                      support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=joint-support"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=400&fit=crop"
+                    alt="Ostoreph"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Bone & Joint Health</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Joint Support Formulas</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Advanced formula for bone density and joint mobility
+                      support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=anti-inflammatory"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=400&fit=crop"
+                    alt="Ostoreph"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Bone & Joint Health</div>
+                    <h5 class="product-name">Anti-Inflammatory</h5>
+                    <p class="product-benefits">
+                      Advanced formula for bone density and joint mobility
+                      support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Digestive & Liver Health -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-stomach text-primary"></i> Digestive & Liver
+              Health
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=probiotics"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Livoreph XT"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Digestive & Liver Health</div>
+                    <h5 class="product-name">Probiotics & Prebiotics</h5>
+                    <p class="product-benefits">
+                      Supports liver function and digestive health with natural
+                      ingredients.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=digestive"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Livoreph XT"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Digestive & Liver Health</div>
+                    <h5 class="product-name">Digestive Enzymes</h5>
+                    <p class="product-benefits">
+                      Supports liver function and digestive health with natural
+                      ingredients.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=liver-detox"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Livoreph XT"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Digestive & Liver Health</div>
+                    <h5 class="product-name">Liver Detox & Support</h5>
+                    <p class="product-benefits">
+                      Supports liver function and digestive health with natural
+                      ingredients.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=fiber-supplement"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Livoreph XT"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Digestive & Liver Health</div>
+                    <h5 class="product-name">Fiber Supplement</h5>
+                    <p class="product-benefits">
+                      Supports liver function and digestive health with natural
+                      ingredients.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Women's Wellness -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-gender-female text-primary"></i> Women's Wellness
+              & Fertility
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=pcos"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Pusabam Q10"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Women's Wellness & Fertility
+                    </div>
+                    <h5 class="product-name">PCOS/PCOD Support</h5>
+                    <p class="product-benefits">
+                      Coenzyme Q10 formulation for women's health and wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=iron"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Women's Wellness & Fertility
+                    </div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Iron, Calcium & Multivitamins</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=prenatal"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Women's Wellness & Fertility
+                    </div>
+                    <div class="line-clamp">
+                      <h5 class="product-name">
+                      Prenatal & Postnatal Supplements
+                    </h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=fertility"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Women's Wellness & Fertility
+                    </div>
+                    <div class="line-clamp">
+                      <h5 class="product-name">
+                      Fertility Support (CoQ10, Myo-Inositol, etc.)
+                    </h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Men's Wellness -->
+          <div class="mb-5 ">
+            <h4 class="mb-4">
+              <i class="bi bi-gender-male text-primary"></i> Men's Wellness &
+              Fertility
+            </h4>
+            <div class="row fix-container" >
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=testosterone"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Pusabam Q10"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Men's Wellness & Fertility
+                    </div>
+                    <h5 class="product-name">Testosterone Support</h5>
+                    <p class="product-benefits">
+                      Coenzyme Q10 for men's health, energy, and vitality
+                      support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=vitality"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Pusabam Q10"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Men's Wellness & Fertility
+                    </div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Vitality & Energy Boosters</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Coenzyme Q10 for men's health, energy, and vitality
+                      support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=fertility-enhance"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Pusabam Q10"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Men's Wellness & Fertility
+                    </div>
+                    <h5 class="product-name">Fertility Enhancers</h5>
+                    <p class="product-benefits">
+                      Coenzyme Q10 for men's health, energy, and vitality
+                      support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pediatric Nutrition -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-heart text-primary"></i> Pediatric Nutrition
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=growth"
+                  class="product-card"
+                >
+                  <img
+                    src="Image/product/gastromed3.png"
+                    alt="Rebavit Syp"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pediatric Nutrition</div>
+                    <h5 class="product-name">Growth Supplements</h5>
+                    <p class="product-benefits">
+                      Specially formulated for children's nutritional needs and
+                      growth support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=immunity-booster"
+                  class="product-card"
+                >
+                  <img
+                    src="Image/product/gastromed3.png"
+                    alt="Rebavit Syp"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pediatric Nutrition</div>
+                    <h5 class="product-name">Immunity Boosters</h5>
+                    <p class="product-benefits">
+                      Specially formulated for children's nutritional needs and
+                      growth support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=dha-brain"
+                  class="product-card"
+                >
+                  <img
+                    src="Image/product/gastromed3.png"
+                    alt="Rebavit Syp"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pediatric Nutrition</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">DHA / Brain Development</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specially formulated for children's nutritional needs and
+                      growth support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=kid-friendly"
+                  class="product-card"
+                >
+                  <img
+                    src="Image/product/gastromed3.png"
+                    alt="Rebavit Syp"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pediatric Nutrition</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Kid-Friendly Multivitamins</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specially formulated for children's nutritional needs and
+                      growth support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Skincare & Beauty Nutrition -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-gender-female text-primary"></i>Skincare & Beauty
+              Nutrition
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=collagen"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Pusabam Q10"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Skincare & Beauty Nutrition
+                    </div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Collagen Supplements</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Coenzyme Q10 formulation for women's health and wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=biotin"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Skincare & Beauty Nutrition
+                    </div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Biotin, Hair & Nalis Nutrition</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=antioxidants"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Skincare & Beauty Nutrition
+                    </div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Antioxidants for Skin Glow</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=skin-repair"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Skincare & Beauty Nutrition
+                    </div>
+                    <h5 class="product-name">Skin Repair Formulas</h5>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Weight Management -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-gender-female text-primary"></i>Weight Management
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=fat-burners"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Pusabam Q10"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Weight Management</div>
+                    <h5 class="product-name">Fat Burners</h5>
+                    <p class="product-benefits">
+                      Coenzyme Q10 formulation for women's health and wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=appetite"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Weight Management</div>
+                    <h5 class="product-name">Appetite Controllers</h5>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=green-tea"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Weight Management</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Green Tea / Garcinia / CLA</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=carb-sugar"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Weight Management</div>
+                    <div class="line-clamp">
+                      <h5 class="product-name">
+                      Carb & Sugar Metabolism Support
+                    </h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Protein & Sports Nutritions -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-gender-female text-primary"></i>Protein & Sports
+              Nutrition
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=whey-plant"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Pusabam Q10"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Protein & Sports Nutrition
+                    </div>
+                    <h5 class="product-name">Whey & Plant Protein</h5>
+                    <p class="product-benefits">
+                      Coenzyme Q10 formulation for women's health and wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=mass-gainers"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Protein & Sports Nutrition
+                    </div>
+                    <h5 class="product-name">Mass Gainers</h5>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=amino-acids"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Protein & Sports Nutrition
+                    </div>
+                    <h5 class="product-name">Amino Acids</h5>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=recovery-formulas"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Feronent LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Protein & Sports Nutrition
+                    </div>
+                    <h5 class="product-name">Recovery Formulas</h5>
+                    <p class="product-benefits">
+                      Specialized formula for women's nutritional needs and
+                      wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pharmaceuticals Category -->
+        <div
+          id="pharmaceuticals"
+          class="category-content"
+          style="display: none"
+        >
+          <h3 class="mb-5 text-center">Pharmaceutical Products</h3>
+
+          <!-- Gastro -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-stomach text-primary"></i>Gastroenterology
+              (Gastro)
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=acidity"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Livoreph S"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Gastroenterology (Gastro)
+                    </div>
+                    <h5 class="product-name">Acidity & Reflux Care</h5>
+                    <p class="product-benefits">
+                      Liver support and digestive health management.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=digestive-enzyme"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Livoreph XT"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Gastroenterology (Gastro)
+                    </div>
+                    <h5 class="product-name">Digestive Enzymes</h5>
+                    <p class="product-benefits">
+                      Advanced liver and digestive system support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=gut-health"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Rebezod D"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Gastroenterology (Gastro)
+                    </div>
+                    <h5 class="product-name">Gut Health Products</h5>
+                    <p class="product-benefits">
+                      Gastrointestinal health and acid management.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=liver-support-medi"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop"
+                    alt="Tudopan DSR"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Gastroenterology (Gastro)
+                    </div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Liver Support Medicines</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Delayed-release formulation for gastric protection.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ortho -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-bone text-primary"></i>Orthopedics (Ortho)
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=bone-health-support"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop"
+                    alt="Ostoreph"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Orthopedics (Ortho)</div>
+                    <h5 class="product-name">Bone Health Support</h5>
+                    <p class="product-benefits">
+                      Bone health and orthopedic support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=joint-pain"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=400&fit=crop"
+                    alt="Calciblis"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Orthopedics (Ortho)</div>
+                    <h5 class="product-name">Joint Pain Relief</h5>
+                    <p class="product-benefits">
+                      Calcium and bone strength support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=calcium-vit"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=400&fit=crop"
+                    alt="Calciblis"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Orthopedics (Ortho)</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Calcium & Vitamin D Products</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Calcium and bone strength support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Respiratory & Pulmonology -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-lungs text-primary"></i> Respiratory & Pulmonology
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=cough-syrup"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Montireph LC"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Respiratory & Pulmonology
+                    </div>
+                    <h5 class="product-name">Cough Syrup</h5>
+                    <p class="product-benefits">
+                      Respiratory health and lung function support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=anti-allergic"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Montireph LC Jr"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Respiratory & Pulmonology
+                    </div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Anti-Allergic & Anti-Cold</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Pediatric respiratory health support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=bronchila"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Pusalo BM"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Respiratory & Pulmonology
+                    </div>
+                    <h5 class="product-name">Bronchodiators</h5>
+                    <p class="product-benefits">
+                      Bronchial management and respiratory relief.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=asthma"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop"
+                    alt="Tudokof DX"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">
+                      Respiratory & Pulmonology
+                    </div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Asthma Care Medicines</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Cough and respiratory symptom management.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Antibiotics -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-shield-check text-primary"></i> Antibiotics &
+              Anti-Infectives
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=broad-spectrum"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Obioreph MS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Antibiotics</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Broad-Spectrum Antibiotics</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Broad-spectrum antibiotic for bacterial infections.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=anti-bact"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Obioreph OZ"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Antibiotics</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Anti-Bacterial Formulations</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Combination antibiotic for effective treatment.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=anti-micro"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Pusaclav 625"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Antibiotics</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Anti-Microbial Medicines</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Amoxicillin-clavulanate combination therapy.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pain Management -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-heart-pulse text-primary"></i> Pain Management &
+              Neurology
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=analgesics"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Pusadol SP"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pain Management</div>
+                    <h5 class="product-name">Analgesics</h5>
+                    <p class="product-benefits">
+                      Effective pain relief and management.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=neurpathic-pain"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Pusadol SP"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pain Management</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Neuropathic Pain Medicines</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Effective pain relief and management.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=migrane"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Pusadol SP"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pain Management</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Migrane Management</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Effective pain relief and management.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=never-health"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Pusadol SP"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pain Management</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Never Health Formulations</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Effective pain relief and management.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dermatology -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-droplet text-primary"></i> Dermatology (Derma)
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=anti-fungal"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Mupizen"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Dermatology</div>
+                    <h5 class="product-name">Anti-Fungal</h5>
+                    <p class="product-benefits">
+                      Topical treatment for skin conditions.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=anti-bacterial"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Mupizen"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Dermatology</div>
+                    <h5 class="product-name">Anti-Bacterial</h5>
+                    <p class="product-benefits">
+                      Topical treatment for skin conditions.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=skin-treatment"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Mupizen"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Dermatology</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Skin Treatment Solutions</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Topical treatment for skin conditions.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=moisture"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=400&fit=crop"
+                    alt="Mupizen"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Dermatology</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Moisturizer & Repair Creams</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Topical treatment for skin conditions.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gynae -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-gender-female text-primary"></i>Gynecology (Gynae)
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=women-well"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=400&fit=crop"
+                    alt="Femaguterone D"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Gynecology</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Women's Wellness Medicines</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Women's health and gynecological support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=hormonal-balance"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop"
+                    alt="Pusabtam Q10"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Gynecology</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Hormonal Balance Support</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Coenzyme Q10 for women's wellness.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=fertility-pre"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=400&fit=crop"
+                    alt="Feronext LS"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Gynecology</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Fertility & Prenatal Care</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Specialized gynecological health support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pediatrics -->
+          <div class="mb-5">
+            <h4 class="mb-4">
+              <i class="bi bi-heart text-primary"></i> Pediatrics
+            </h4>
+            <div class="row">
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=immu-boost"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Lanozen"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pediatrics</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Immunity Boosters for Kids</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Pediatric liver and digestive support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=growth-supple"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Lanozen"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pediatrics</div>
+                    <h5 class="product-name">Growth Supplements</h5>
+                    <p class="product-benefits">
+                      Pediatric liver and digestive support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=cold-fever"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Lanozen"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pediatrics</div>
+                    <div class="line-clamp">
+                    <h5 class="product-name">Cold & Fever Medicines</h5>
+                    </div>
+                    <p class="product-benefits">
+                      Pediatric liver and digestive support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3 mb-4">
+                <a
+                  href="product-detail.html?product=kid-friendly"
+                  class="product-card"
+                >
+                  <img
+                    src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop"
+                    alt="Lanozen"
+                    class="product-image"
+                  />
+                  <div class="product-card-body">
+                    <div class="product-category">Pediatrics</div>
+                    <h5 class="product-name">Kid-Friendly Syrups</h5>
+                    <p class="product-benefits">
+                      Pediatric liver and digestive support.
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <!-- <h5><i class="bi bi-capsule"></i> Rephadex</h5> -->
+             <img src="Image/logo/Rephadex.jpg" alt="" height="120px" width="150px">
+            <p>
+              Trusted third-party pharma manufacturer with modern infrastructure
+              focused on both nutraceutical and pharmaceutical formulations.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="partners.html">Manufacturing Partners</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="career.html">Career</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h5>Contact Info</h5>
+            <p class="small">
+              <i class="bi bi-envelope"></i> info@rephadex.com<br />
+              <i class="bi bi-telephone"></i> +91 79039 67603
+            </p>
+          </div>
+        </div>
+        <hr class="my-4" style="border-color: #444" />
+        <div class="row">
+          <div class="col-12 text-center">
+            <p>&copy; 2024 Rephadex Pvt. Ltd. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Category Toggle Function
+      function showCategory(category) {
+        document.querySelectorAll(".category-content").forEach((content) => {
+          content.style.display = "none";
+        });
+        document.querySelectorAll(".category-tab").forEach((tab) => {
+          tab.classList.remove("active");
+        });
+        document.getElementById(category).style.display = "block";
+        event.target.classList.add("active");
+      }
+
+      // Check URL parameter for category
+      const urlParams = new URLSearchParams(window.location.search);
+      const category = urlParams.get("category");
+      if (category === "pharmaceuticals") {
+        showCategory("pharmaceuticals");
+        document.querySelectorAll(".category-tab").forEach((tab) => {
+          if (tab.textContent.includes("Pharmaceuticals")) {
+            tab.classList.add("active");
+          } else {
+            tab.classList.remove("active");
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
